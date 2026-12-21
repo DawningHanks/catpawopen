@@ -7,7 +7,7 @@
 MiraPlay 首页右上角添加 → CatPawOpen 源 → 裸填 (不要包 JSON 外壳):
 
 ```
-https://raw.githubusercontent.com/DawningHanks/catpawopen-missav/main/index.config.js.md5
+https://raw.githubusercontent.com/DawningHanks/catpawopen/main/index.js.md5
 ```
 
 添加成功后进入该源, 站点列表选 MissAV。
