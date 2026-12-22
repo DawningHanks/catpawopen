@@ -16,7 +16,6 @@ var __copyProps = (to, from, except, desc) => {
 };
 var __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);
 
-// ../../../../process_files/qita/catpawopen-missav/index.config.src.js
 var index_config_src_exports = {};
 __export(index_config_src_exports, {
   default: () => index_config_src_default
