@@ -36,3 +36,11 @@ https://raw.githubusercontent.com/DawningHanks/catpawopen/main/gimy/index.js.md5
 - shenmiyuan 分类：最近更新 / 新作上市 / 今日热门 / 本周热门 / 本月热门 / 中文字幕 / 无码流出 / 女优排行；支持搜索。
 - 播放默认流畅档，可切换清晰度。
 - 仅供个人在合法、成年且当地允许的范围内使用。
+
+无代理环境可用自有反代地址（与上面一一对应）：
+
+```
+https://gh.tamato.cc.cd/index.js.md5
+https://gh.tamato.cc.cd/shenmiyuan/index.js.md5
+https://gh.tamato.cc.cd/gimy/index.js.md5
+```
