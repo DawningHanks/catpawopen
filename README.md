@@ -16,6 +16,12 @@ https://raw.githubusercontent.com/DawningHanks/catpawopen/main/index.js.md5
 https://raw.githubusercontent.com/DawningHanks/catpawopen/main/shenmiyuan/index.js.md5
 ```
 
+剧迷独立版：
+
+```
+https://raw.githubusercontent.com/DawningHanks/catpawopen/main/gimy/index.js.md5
+```
+
 ## 文件
 
 - `index.js` — 整合版运行时
