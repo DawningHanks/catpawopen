@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/DawningHanks/catpawopen/main/index.js.md5
 https://raw.githubusercontent.com/DawningHanks/catpawopen/main/shenmiyuan/index.js.md5
 ```
 
-剧迷 + 17c + 官方聚合 独立版：
+剧迷 + 官方聚合 独立版：
 
 ```
 https://raw.githubusercontent.com/DawningHanks/catpawopen/main/gimy/index.js.md5
@@ -33,7 +33,7 @@ https://raw.githubusercontent.com/DawningHanks/catpawopen/main/gimy/index.js.md5
 
 ## 说明
 
-- shenmiyuan 分类：最近更新 / 新作上市 / 今日热门 / 本周热门 / 本月热门 / 中文字幕 / 无码流出 / 女优排行；支持搜索。
+- 支持分类+搜索。
 - 播放默认流畅档，可切换清晰度。
 - 仅供个人在合法、成年且当地允许的范围内使用。
 
