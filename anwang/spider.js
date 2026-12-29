@@ -10,7 +10,7 @@ const CATS = [
 ];
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
 // 代理兜底: 手机直连被出口 IP 挡 (403) 时走自建代理; 填 {url, token} 启用, 留空禁用
-const PROXY = null;
+const PROXY = { url: 'https://proud-voice-bm69pn0k.sin.unikraft.app', token: '2fffb79c54250091281eb161' };
 const BLOCK_RE = /萝莉|幼女|未成年|小学生|初中生|幼儿园|teen|loli|underage/i;
 const blocked = (t) => BLOCK_RE.test(String(t || ''));
 let lastError = '';
