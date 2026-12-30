@@ -1,4 +1,4 @@
-# CatPawOpen 源 (MiraPlay)
+# CatPawOpen 源
 
 供 MiraPlay 等支持 CatPawOpen 协议的播放器导入的自定义源。
 
@@ -10,7 +10,7 @@
 https://raw.githubusercontent.com/DawningHanks/catpawopen/main/index.js.md5
 ```
 
-纯 shenmiyuan 版：
+PureVideo：
 
 ```
 https://raw.githubusercontent.com/DawningHanks/catpawopen/main/shenmiyuan/index.js.md5
