@@ -23,17 +23,17 @@ __export(index_config_exports, {
 });
 module.exports = __toCommonJS(index_config_exports);
 var index_config_default = {
-  ali: {},
-  quark: {},
-  uc: {},
-  y115: {},
-  baidu: {},
-  sites: {},
-  pans: {},
-  danmu: {},
-  t4: {},
-  cms: {},
+  ali: { token: "", prefix: "阿里" },
+  quark: { cookie: "" },
+  uc: { cookie: "", token: "", ut: "" },
+  y115: { cookie: "" },
+  baidu: { cookie: "" },
+  sites: { list: [] },
+  pans: { list: [] },
+  danmu: { urls: [], autoPush: true, debug: false },
+  t4: { list: [] },
+  cms: { list: [] },
   color: [],
-  live2vod: {},
-  alist: {}
+  live2vod: { sources: [], showMode: "groups", def_pic: "" },
+  alist: []
 };
